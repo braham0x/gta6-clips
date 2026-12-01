@@ -1,0 +1,24 @@
+# Footage and rendered media — huge, never commit
+footage/
+clips/*.mp4
+clips/*.srt
+clips/captioned-backup/
+transcribe_scratch/
+models/
+# Upstream tool is its own git repo (Anil-matcha/AI-Youtube-Shorts-Generator)
+shorts-gen/
+# Python env
+.venv/
+__pycache__/
+*.py[cod]
+# Logs and runtime state
+*.log
+*.err
+*.out
+transcribe_progress.json
+# Secrets — never commit
+.env
+*.key
+*.pem
+# OS
+.DS_Store
