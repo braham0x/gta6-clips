@@ -22,3 +22,7 @@ transcribe_progress.json
 *.pem
 # OS
 .DS_Store
+
+# Frame-check stills and scratch renders
+frames-*/
+tmp1080/
